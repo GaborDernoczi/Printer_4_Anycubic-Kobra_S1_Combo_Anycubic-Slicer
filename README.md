@@ -3,11 +3,11 @@
 ## Anycubic Kobra S1 Combo
 
 The Anycubic Kobra S1 Combo is an enclosed CoreXY FDM printer for high-speed, single- or multi-color printing. The Combo includes an ACE Pro unit for four-color printing and filament drying.
-<img width="1120" height="696" alt="image" src="https://github.com/user-attachments/assets/846b2972-be1e-4706-b524-33297f1f45d6" />
+<img width="1120" height="696" alt="kobra" src="https://github.com/user-attachments/assets/6d02e45c-048e-4a5b-8f23-1aaa2807cd8f" />
+<img width="1120" height="840" alt="pen-holder_cavaliere_1" src="https://github.com/user-attachments/assets/9d51ff46-da07-4fe8-8b9f-0644f56d8502" />
+<img width="496" height="934" alt="a" src="https://github.com/user-attachments/assets/c3c887ec-8817-4b5c-9d92-9488d87b5083" />
+<img width="496" height="714" alt="b" src="https://github.com/user-attachments/assets/def3e12a-fb8b-4981-917b-9725d80a91ca" />
 
-![Anycubic Kobra S1 Combo](Pictures/pen%20holder_cavaliere_1.JPG)
-<img width="496" height="714" alt="image" src="https://github.com/user-attachments/assets/c34c55fc-9dea-4506-8203-966cbb9d82a8" />
-<img width="379" height="714" alt="a" src="https://github.com/user-attachments/assets/5aa49556-7dac-493d-8632-b027f83ef5fc" />
 
 
 
