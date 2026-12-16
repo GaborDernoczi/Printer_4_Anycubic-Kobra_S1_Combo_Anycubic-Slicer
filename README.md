@@ -6,6 +6,8 @@ The Anycubic Kobra S1 Combo is an enclosed CoreXY FDM printer for high-speed, si
 <img width="1120" height="696" alt="image" src="https://github.com/user-attachments/assets/846b2972-be1e-4706-b524-33297f1f45d6" />
 
 ![Anycubic Kobra S1 Combo](Pictures/pen%20holder_cavaliere_1.JPG)
+<img width="496" height="714" alt="image" src="https://github.com/user-attachments/assets/c34c55fc-9dea-4506-8203-966cbb9d82a8" />
+
 
 ### Technical overview
 
